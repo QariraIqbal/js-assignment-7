@@ -1,0 +1,204 @@
+ body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(200deg, #ab77c2,#975670,#be3232 );
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 50px 20px;
+  }
+
+  .todo-container {
+    background:linear-gradient(200deg, #dc8bff,#f381af,#f48686 );
+    backdrop-filter: blur(10px);
+    padding: 40px;
+    border-radius: 30px;
+    max-width: 500px;
+    width: 100%;
+    box-shadow: 0 16px 40px rgba(0,0,0,0.6);
+  }
+
+  h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 2em;
+    color: #7b0a6ad7;
+  }
+
+  .input-area {
+    display: flex;
+    margin-bottom: 25px;
+    gap: 10px;
+  }
+
+  input[type="text"] {
+    flex: 1;
+    padding: 15px 20px;
+    border: 4px solid #b50681;
+    border-radius: 25px;
+    font-size: 1.1em;
+    outline: none;
+    transition: border-color 0.3s, box-shadow 0.3s;
+  }
+
+  input[type="text"]:focus {
+    border-color: #7b2a96;
+    box-shadow: 0 0 10px rgba(59, 58, 58, 0.2);
+  }
+
+  button.add-btn {
+    padding: 15px 25px;
+    border: none;
+    border-radius: 25px;
+    background-color: #66319a;
+    background-image: linear-gradient(50deg, #9f1ba8, #d43a5c);
+    color: #fff;
+    font-size: 1.3em;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+    display: flex;
+  }
+
+  button.add-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+  }
+
+  ul.todo-list {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+  }
+
+  li.todo-item {
+    background: #cd24b4;
+    color: #fff;
+    padding: 15px 20px;
+    margin-bottom: 15px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+
+  li.todo-item:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 24px rgba(0,0,0,0.2);
+  }
+
+  .task-text {
+    flex:1;
+    margin-left: 15px;
+    font-size: 1.1em;
+    transition: color 0.3s, text-decoration 0.3s;
+  }
+
+  .task-text.completed {
+    text-decoration: line-through;
+    color: #58046b;
+  }
+
+  .btn-group {
+    display: flex;
+    gap: 8px;
+  }
+
+  button {
+    border: none;
+    border-radius: 12px;
+    padding: 8px 14px;
+    cursor: pointer;
+    font-size: 0.9em;
+    transition: background-color 0.3s, transform 0.2s;
+  }
+
+  .edit-btn {
+    background-color: #692c31;
+    color: #fff;
+  }
+
+  .edit-btn:hover {
+    background-color: #58046b;
+    transform: scale(1.05);
+  }
+
+  .delete-btn {
+    background-color:#692c31;
+    color: #fff;
+  }
+
+  .delete-btn:hover {
+    background-color: #58046b;
+    transform: scale(1.05);
+  }
+
+  .complete-btn {
+    background-color:1 #692c31;
+    color: #fff;
+  }
+
+  .complete-btn:hover {
+    background-color: #e5e6c8;
+    transform: scale(1.05);
+  }
+
+  .actions {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 20px;
+  }
+
+  #clearCompleted {
+    background-color:#692c31;
+  }
+
+  #clearCompleted:hover {
+    background-color: #692c31;
+    transform: scale(1.05);
+  }
+
+  /* Responsive */
+  @media(max-width:300px){
+    body {
+      padding:20px;
+    }
+    input[type="text"] {
+      font-size: 1em;
+      width:50px;
+      height:20px;
+    }
+    h1{
+        width:150px;
+    }
+    /* button.add-btn{
+       display: block;
+       justify-content: center;
+    } */
+    .task-text{
+    margin-left:2px;
+    }
+    .edit-btn{
+       font-size:10px;
+       width:20px;
+       padding-left:1px;
+    }
+     .complete-btn {
+       font-size:10px;
+       width:25px;
+       padding-left:1px;
+       padding-right:1px; 
+     }
+    .delete-btn{
+       font-size:10px;
+       width:20px;
+       padding-left:1px;
+       padding-right:1px;
+    }
+    #clearCompleted {
+        display:block;
+        margin-right: 30px;
+    }
+  }

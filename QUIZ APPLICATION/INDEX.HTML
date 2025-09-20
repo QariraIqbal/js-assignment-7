@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>quiz application</title>
+    <link rel="stylesheet" href="./style.css">
+    <!-- Google Fonts Link -->
+     <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container" id="quiz-container">
+        <h1>Web Development Quiz</h1>
+        <div class="question-section" id="question-section">
+            <div class="question">Q1: What does HTML stand for?</div>
+        </div>
+        <div class="options" id="options">
+        <div class="option">
+            <input type="radio" name="answer" id="opt0" value="0">
+            <label for="opt0">HyperText Markup Language</label>
+        </div>
+        <div class="option">
+            <input type="radio" name="answer" id="opt1" value="1">
+            <label for="opt1">Hyperlink and Text Markup Language</label>
+        </div>
+         <div class="option">
+            <input type="radio" name="answer" id="opt2" value="2">
+            <label for="opt2">Hone Tool Markup Language</label>
+        </div>
+         <div class="option">
+            <input type="radio" name="answer" id="opt3" value="3">
+            <label for="opt1">Hyper Text Markdown Language</label>
+        </div>
+    </div>
+    <div class="buttons">
+        <button id="prev-btn" onclick="prevQuestion()" disabled>Previous</button>
+        <button id="next-btn" onclick="nextQuestion()">Next</button>
+        </div>
+        <div id="result" style="display: none;"></div>
+        </div>
+        <script src="./INDEX.JS"></script>
+        
+</body>
+</html>
